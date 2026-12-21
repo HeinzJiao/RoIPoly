@@ -100,6 +100,12 @@ This repository belongs to a broader research line on polygonal vectorization fr
 | **LDPoly** | ISPRS 2025 | Latent diffusion for polygonal road outline extraction in topographic mapping. | [Paper](https://doi.org/10.1016/j.isprsjprs.2025.10.005) · [Code](https://github.com/HeinzJiao/LDPoly) · [Data and Weights](https://drive.google.com/drive/folders/1jsjuZxFdU9a8q-m0TNCj1MfX9rixTYJl?usp=sharing) · [Demo](https://colab.research.google.com/drive/1IW5AGfn3w3y9wSquYgXolGhcVwIWkoNd#scrollTo=eval_run) |
 | **PolyR-CNN** | ISPRS 2024 | End-to-end polygonal building outline extraction with efficient RoI-based modeling. | [Paper](https://doi.org/10.1016/j.isprsjprs.2024.10.006) · [Code](https://github.com/HeinzJiao/PolyR-CNN) |
 
+## License
+
+The original RoIPoly source code and scripts are distributed under the [MIT License](LICENSE.md). Third-party code remains subject to its original licenses and copyright notices.
+
+Datasets and pretrained weights are governed by their respective terms and are outside the scope of this code license.
+
 ## Acknowledgements
 
 This repository benefits from the excellent open-source contributions of [Sparse R-CNN](https://github.com/PeizeSun/SparseR-CNN), [Deformable DETR](https://github.com/fundamentalvision/Deformable-DETR), and [RoomFormer](https://github.com/ywyue/RoomFormer). We thank the authors for their great work.
